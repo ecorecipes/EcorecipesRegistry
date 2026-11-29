@@ -1,0 +1,12 @@
+["0.1.0"]
+ACSets = "227ef7b5-1206-438b-ac65-934d6da304b8"
+BayesianNetworkFormats = "590d4596-919e-4d5f-b4a5-097a6400eab8"
+BayesianNetworkInference = "195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5"
+BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
+EcologicalInterfaces = "8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104"
+FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+GATlab = "f0ffcf3b-d13a-433e-917c-cc44ccf5ead2"
+Graphs = "86223c79-3864-5bf0-83f7-82e725a168b6"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+StructTypes = "856f2bd8-1eba-4b0a-8007-ebc267875bd4"

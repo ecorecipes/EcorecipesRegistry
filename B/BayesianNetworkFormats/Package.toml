@@ -1,0 +1,3 @@
+name = "BayesianNetworkFormats"
+repo = "https://github.com/ecorecipes/BayesianNetworkFormats.jl.git"
+uuid = "590d4596-919e-4d5f-b4a5-097a6400eab8"

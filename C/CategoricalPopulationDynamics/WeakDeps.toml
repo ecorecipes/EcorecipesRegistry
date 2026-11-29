@@ -1,0 +1,6 @@
+["0.1.7"]
+ContinuousStatePopulationDynamics = "5a68bfab-dffa-4d3c-8723-3d784ca1a3c3"
+FiniteStatePopulationDynamics = "c910fb8b-fb88-47fe-a579-bc7a7e1444df"
+IndividualBasedPopulationDynamics = "44fa53de-a3b8-4fb2-957a-7c8ba15902ba"
+IntegralProjectionModels = "00376763-44f4-49c9-a075-cdcba60854bb"
+MatrixProjectionModels = "521f12cc-5854-454d-93a2-8be28ae7cee2"

@@ -1,0 +1,13 @@
+["0.1.0"]
+ACSets = "0.2.29 - 0.2"
+BayesianNetworkFormats = "0.1"
+BayesianNetworkInference = "0.1"
+BayesianNetworks = "0.1"
+CategoricalBayesianNetworks = "0.1"
+Catlab = "0.17.6 - 0.17"
+Dates = "1"
+EcologicalInterfaces = "0.1"
+FiniteKernels = "0.1"
+InfluenceDiagrams = "0.1"
+MarkovCategories = "0.1"
+julia = "1.13.0 - 1"

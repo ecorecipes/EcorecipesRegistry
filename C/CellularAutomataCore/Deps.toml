@@ -1,0 +1,6 @@
+["0.1.0"]
+Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
+CommonSolve = "38540f10-b2f7-11e9-35d8-d573e4eb0ff2"
+EcologicalInterfaces = "8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104"
+RecipesBase = "3cdcf5f2-1ef4-517c-9805-6587b60abb01"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"

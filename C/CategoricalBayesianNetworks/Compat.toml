@@ -1,0 +1,8 @@
+["0.1.0"]
+ACSets = "0.2.29 - 0.2"
+BayesianNetworkFormats = "0.1"
+BayesianNetworks = "0.1"
+Catlab = "0.17.6 - 0.17"
+FiniteKernels = "0.1"
+MarkovCategories = "0.1"
+julia = "1.13.0 - 1"

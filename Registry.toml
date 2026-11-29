@@ -1,0 +1,172 @@
+description = "Julia package registry for the github.com/ecorecipes ecological modeling, category theory, and decision analysis suite"
+name = "EcorecipesRegistry"
+repo = "https://github.com/ecorecipes/EcorecipesRegistry.git"
+uuid = "7c4a91d2-5b8e-4e13-9f21-8a3c6d4e5019"
+
+[packages.00376763-44f4-49c9-a075-cdcba60854bb]
+name = "IntegralProjectionModels"
+path = "I/IntegralProjectionModels"
+
+[packages.00b8c1c6-283c-44e9-ae26-c0451d2a8725]
+name = "FoodWebDynamics"
+path = "F/FoodWebDynamics"
+
+[packages.049c65f7-fd94-4f03-8c0a-83602e57dd21]
+name = "ArkModelZoo"
+path = "A/ArkModelZoo"
+
+[packages.04a5e6ed-5bdd-4eeb-ad4c-515b60df3359]
+name = "CategoricalPopulationDynamics"
+path = "C/CategoricalPopulationDynamics"
+
+[packages.15ae6619-3517-4aad-88ea-30ec1d16fab1]
+name = "PartiallySpecifiedModels"
+path = "P/PartiallySpecifiedModels"
+
+[packages.195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5]
+name = "BayesianNetworkInference"
+path = "B/BayesianNetworkInference"
+
+[packages.1f27deb3-efb8-4edc-a44b-7ee0f15251d5]
+name = "PhysiologicallyBasedDemographicModels"
+path = "P/PhysiologicallyBasedDemographicModels"
+
+[packages.225de920-55da-40a7-8ddb-3f32ee84be8d]
+name = "Chytridiomycosis"
+path = "C/Chytridiomycosis"
+
+[packages.275b8ea7-c103-4ed2-bde0-0231911d138f]
+name = "Aeolis"
+path = "A/Aeolis"
+
+[packages.2ee73795-50db-4096-9573-22982ed4949b]
+name = "FiniteKernels"
+path = "F/FiniteKernels"
+
+[packages.33358fd2-7d60-4541-bded-caea801370e0]
+name = "StructuredPopulationCore"
+path = "S/StructuredPopulationCore"
+
+[packages.3505f67d-a59f-4cd0-9f89-8c0896458498]
+name = "CommunityMatrices"
+path = "C/CommunityMatrices"
+
+[packages.44fa53de-a3b8-4fb2-957a-7c8ba15902ba]
+name = "IndividualBasedPopulationDynamics"
+path = "I/IndividualBasedPopulationDynamics"
+
+[packages.47cc7e5d-7da3-4641-94e9-7875483e9d6c]
+name = "NetLogo"
+path = "N/NetLogo"
+
+[packages.47d2e50c-3d9a-425e-96fd-023c794d3c65]
+name = "BayesianNetworks"
+path = "B/BayesianNetworks"
+
+[packages.50ddae4b-1815-42e3-91f0-2e911b0f75ff]
+name = "CategoricalInfluenceDiagrams"
+path = "C/CategoricalInfluenceDiagrams"
+
+[packages.521f12cc-5854-454d-93a2-8be28ae7cee2]
+name = "MatrixProjectionModels"
+path = "M/MatrixProjectionModels"
+
+[packages.54629d0c-0bd5-4489-a333-4d325b057304]
+name = "DynamicalResilience"
+path = "D/DynamicalResilience"
+
+[packages.590d4596-919e-4d5f-b4a5-097a6400eab8]
+name = "BayesianNetworkFormats"
+path = "B/BayesianNetworkFormats"
+
+[packages.5a68bfab-dffa-4d3c-8723-3d784ca1a3c3]
+name = "ContinuousStatePopulationDynamics"
+path = "C/ContinuousStatePopulationDynamics"
+
+[packages.622e49ff-531b-4915-9a6c-e6359157e6de]
+name = "CategoricalCellularAutomata"
+path = "C/CategoricalCellularAutomata"
+
+[packages.6a9d793e-d09c-4461-8cb4-55c12d181024]
+name = "DecisionAnalysis"
+path = "D/DecisionAnalysis"
+
+[packages.7c77e33f-5864-4539-bac5-68419800ee85]
+name = "DominguezGarcia2019"
+path = "D/DominguezGarcia2019"
+
+[packages.83c8271f-e735-439d-be5f-7ff3e7e4c690]
+name = "CategoricalBayesianNetworks"
+path = "C/CategoricalBayesianNetworks"
+
+[packages.89535b7d-47b5-4a7c-ab85-485cba9d75b9]
+name = "MarkovCategories"
+path = "M/MarkovCategories"
+
+[packages.8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104]
+name = "EcologicalInterfaces"
+path = "E/EcologicalInterfaces"
+
+[packages.9cc6b1a6-1e1e-46d8-b981-dc63df3b4b29]
+name = "PowderyMildew"
+path = "P/PowderyMildew"
+
+[packages.a067088d-117e-403c-987b-a1f66e020e3c]
+name = "EcologicalCellularAutomata"
+path = "E/EcologicalCellularAutomata"
+
+[packages.a1d5c0e2-9b47-4e3a-8f61-3c2d6b8e7f10]
+name = "CausalLoopDiagrams"
+path = "C/CausalLoopDiagrams"
+
+[packages.a487d8a1-ae30-4227-807a-1df2ba951c8b]
+name = "CellularAutomataCore"
+path = "C/CellularAutomataCore"
+
+[packages.a7c3e1d4-8f2b-4e9a-b6d5-3c1f8a9e7b2d]
+name = "VitalRateModels"
+path = "V/VitalRateModels"
+
+[packages.b3d9c2a1-4e6f-4b28-9f7a-1c2d3e4f5a6b]
+name = "QTLSim"
+path = "Q/QTLSim"
+
+[packages.b9c7fdfb-c0ad-439e-95de-82bcdae34bd2]
+name = "CategoricalDecisionAnalysis"
+path = "C/CategoricalDecisionAnalysis"
+
+[packages.c6b9e98e-d978-423e-90bc-2541a79df2a3]
+name = "EcologicalBayesianNetworks"
+path = "E/EcologicalBayesianNetworks"
+
+[packages.c910fb8b-fb88-47fe-a579-bc7a7e1444df]
+name = "FiniteStatePopulationDynamics"
+path = "F/FiniteStatePopulationDynamics"
+
+[packages.c9d7ffd9-8e9b-4c2f-8af4-9cd333236b7e]
+name = "MatrixCommunityModels"
+path = "M/MatrixCommunityModels"
+
+[packages.cd3dbe2d-275d-4a8e-841a-d44f7f7abf07]
+name = "InfluenceDiagrams"
+path = "I/InfluenceDiagrams"
+
+[packages.e29c7508-f4c5-4b16-af77-a4fecfb7735a]
+name = "BayesianAdditiveRegressionTrees"
+path = "B/BayesianAdditiveRegressionTrees"
+
+[packages.e31f93f6-99b1-4a70-b0c5-c402beffe4e1]
+name = "ResilienceCore"
+path = "R/ResilienceCore"
+
+[packages.ecc83ff5-b643-490c-9834-2f677e513bf1]
+name = "AshDieback"
+path = "A/AshDieback"
+
+[packages.f5b95e24-6450-466f-92b1-fee0c65c0d6b]
+name = "GAM"
+path = "G/GAM"
+
+[packages.feb69f74-2d26-4d56-879c-d0b72bc1cf1a]
+name = "CellularAutomataInference"
+path = "C/CellularAutomataInference"

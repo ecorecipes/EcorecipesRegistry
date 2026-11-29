@@ -1,0 +1,5 @@
+["0.1.7"]
+ContinuousStatePopulationDynamics = "0.1 - 0.2"
+FiniteStatePopulationDynamics = "0.1 - 0.2"
+IntegralProjectionModels = "0.1.2 - 0.2"
+MatrixProjectionModels = "0.1.4 - 0.2"

@@ -1,0 +1,8 @@
+["0.1.1"]
+BayesianAdditiveRegressionTrees = "0.1"
+BayesianNetworkInference = "0.1"
+BayesianNetworks = "0.1"
+FiniteKernels = "0.1"
+GAM = "0.3"
+InfluenceDiagrams = "0.1"
+SciMLBase = "2 - 3"

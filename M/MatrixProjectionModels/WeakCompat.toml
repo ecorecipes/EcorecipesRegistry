@@ -1,0 +1,6 @@
+["0.2.1"]
+CSV = "0.10"
+DataFrames = "1"
+Downloads = "1"
+Plots = "1"
+RData = "1"

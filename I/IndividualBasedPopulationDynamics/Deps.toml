@@ -1,0 +1,7 @@
+["0.2.0"]
+Ark = "56664e29-41e4-4ea5-ab0e-825499acc647"
+CommonSolve = "38540f10-b2f7-11e9-35d8-d573e4eb0ff2"
+EcologicalInterfaces = "8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
+StructuredPopulationCore = "33358fd2-7d60-4541-bded-caea801370e0"

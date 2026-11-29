@@ -1,0 +1,12 @@
+["0.1.0"]
+CommonSolve = "0.2.14 - 0.2"
+Distributions = "0.25.133 - 0.25"
+EcologicalInterfaces = "0.1"
+LinearAlgebra = "1"
+LogExpFunctions = "1"
+OrdinaryDiffEqTsit5 = "2.1.0 - 2"
+OrdinaryDiffEqVerner = "2.4.0 - 2"
+Random = "1"
+SciMLBase = "3.58.0 - 3"
+SparseArrays = "1"
+julia = "1.13.0 - 1"

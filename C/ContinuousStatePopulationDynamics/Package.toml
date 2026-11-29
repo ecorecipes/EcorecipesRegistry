@@ -1,0 +1,3 @@
+name = "ContinuousStatePopulationDynamics"
+repo = "https://github.com/ecorecipes/ContinuousStatePopulationDynamics.jl.git"
+uuid = "5a68bfab-dffa-4d3c-8723-3d784ca1a3c3"

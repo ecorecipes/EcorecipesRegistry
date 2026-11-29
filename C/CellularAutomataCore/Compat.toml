@@ -1,0 +1,7 @@
+["0.1.0"]
+Adapt = "4"
+CommonSolve = "0.2"
+EcologicalInterfaces = "0.1"
+RecipesBase = "1"
+SciMLBase = "3"
+julia = "1.13.0 - 1"

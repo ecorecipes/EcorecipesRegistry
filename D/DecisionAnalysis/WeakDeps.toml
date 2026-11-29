@@ -1,0 +1,8 @@
+["0.1.1"]
+BayesianAdditiveRegressionTrees = "e29c7508-f4c5-4b16-af77-a4fecfb7735a"
+BayesianNetworkInference = "195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5"
+BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
+FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+GAM = "f5b95e24-6450-466f-92b1-fee0c65c0d6b"
+InfluenceDiagrams = "cd3dbe2d-275d-4a8e-841a-d44f7f7abf07"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"

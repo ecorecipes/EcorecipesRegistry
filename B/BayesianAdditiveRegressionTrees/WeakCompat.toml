@@ -1,0 +1,12 @@
+["0.1.0"]
+AbstractMCMC = "5"
+CategoricalArrays = ["0.10", "1"]
+Distributions = "0.25"
+JSON = ["0.21", "1"]
+KernelAbstractions = "0.10"
+LogDensityProblems = "2"
+MCMCChains = "6 - 7"
+MCMCDiagnosticTools = "0.3"
+MLJModelInterface = "1"
+RecipesBase = "1"
+StatsModels = "0.7"

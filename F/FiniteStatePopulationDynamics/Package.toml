@@ -1,0 +1,3 @@
+name = "FiniteStatePopulationDynamics"
+repo = "https://github.com/ecorecipes/FiniteStatePopulationDynamics.jl.git"
+uuid = "c910fb8b-fb88-47fe-a579-bc7a7e1444df"

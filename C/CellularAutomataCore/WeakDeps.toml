@@ -1,0 +1,7 @@
+["0.1.0"]
+Agents = "46ada45e-f475-11e8-01d0-f70cc89e6671"
+Ark = "56664e29-41e4-4ea5-ab0e-825499acc647"
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Rasters = "a3a2b9e3-a471-40c9-b274-f788e487c689"

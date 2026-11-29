@@ -1,0 +1,6 @@
+["0.3.0"]
+DecisionAnalysis = "0.1"
+Distributions = "0.25"
+FluxKAN = "0.9"
+GAM = "0.3"
+SciMLSensitivity = "7.107.0 - 7"

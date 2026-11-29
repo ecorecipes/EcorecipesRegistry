@@ -1,0 +1,3 @@
+name = "NetLogo"
+repo = "https://github.com/ecorecipes/NetLogo.jl.git"
+uuid = "47cc7e5d-7da3-4641-94e9-7875483e9d6c"

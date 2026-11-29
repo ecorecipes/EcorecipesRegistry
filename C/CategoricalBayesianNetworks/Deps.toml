@@ -1,0 +1,7 @@
+["0.1.0"]
+ACSets = "227ef7b5-1206-438b-ac65-934d6da304b8"
+BayesianNetworkFormats = "590d4596-919e-4d5f-b4a5-097a6400eab8"
+BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
+Catlab = "134e5e36-593f-5add-ad60-77f754baafbe"
+FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+MarkovCategories = "89535b7d-47b5-4a7c-ab85-485cba9d75b9"

@@ -1,0 +1,3 @@
+name = "BayesianNetworkInference"
+repo = "https://github.com/ecorecipes/BayesianNetworkInference.jl.git"
+uuid = "195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5"
