@@ -63,6 +63,10 @@ path = "C/CommunityMatrices"
 name = "BiodiversityMetrics"
 path = "B/BiodiversityMetrics"
 
+[packages.44bf1db3-0ef7-4c2c-b702-c00d6b5bca85]
+name = "PopulationViability"
+path = "P/PopulationViability"
+
 [packages.44fa53de-a3b8-4fb2-957a-7c8ba15902ba]
 name = "IndividualBasedPopulationDynamics"
 path = "I/IndividualBasedPopulationDynamics"
@@ -99,6 +103,10 @@ path = "C/ContinuousStatePopulationDynamics"
 name = "CategoricalCellularAutomata"
 path = "C/CategoricalCellularAutomata"
 
+[packages.660d4498-f694-4572-b4d4-333b8d275940]
+name = "SocioEcologicalGames"
+path = "S/SocioEcologicalGames"
+
 [packages.6a9d793e-d09c-4461-8cb4-55c12d181024]
 name = "DecisionAnalysis"
 path = "D/DecisionAnalysis"
@@ -119,9 +127,17 @@ path = "M/MarkovCategories"
 name = "EcologicalInterfaces"
 path = "E/EcologicalInterfaces"
 
+[packages.9c78b49a-bc65-4265-a875-57edaa317240]
+name = "ExpertElicitation"
+path = "E/ExpertElicitation"
+
 [packages.9cc6b1a6-1e1e-46d8-b981-dc63df3b4b29]
 name = "PowderyMildew"
 path = "P/PowderyMildew"
+
+[packages.9e2aaea9-95f9-4919-93a0-7cc1094aa84e]
+name = "LandscapeDisturbance"
+path = "L/LandscapeDisturbance"
 
 [packages.a067088d-117e-403c-987b-a1f66e020e3c]
 name = "EcologicalCellularAutomata"
@@ -143,6 +159,10 @@ path = "E/EcologicalDistributionModels"
 name = "VitalRateModels"
 path = "V/VitalRateModels"
 
+[packages.ad171b5c-788d-4677-95a8-45fce9b447bb]
+name = "WildlifeEpidemiology"
+path = "W/WildlifeEpidemiology"
+
 [packages.b3d9c2a1-4e6f-4b28-9f7a-1c2d3e4f5a6b]
 name = "QTLSim"
 path = "Q/QTLSim"
@@ -162,6 +182,10 @@ path = "A/AdaptiveManagement"
 [packages.c6b9e98e-d978-423e-90bc-2541a79df2a3]
 name = "EcologicalBayesianNetworks"
 path = "E/EcologicalBayesianNetworks"
+
+[packages.c6f86d51-2ece-4d71-8f22-93eafaa418c3]
+name = "BayesianNetworkLearning"
+path = "B/BayesianNetworkLearning"
 
 [packages.c910fb8b-fb88-47fe-a579-bc7a7e1444df]
 name = "FiniteStatePopulationDynamics"

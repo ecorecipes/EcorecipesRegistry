@@ -1,0 +1,5 @@
+["0.1.0"]
+BayesianNetworks = "0.1"
+DecisionAnalysis = "0.1"
+FiniteKernels = "0.1"
+ResilienceCore = "0.1"

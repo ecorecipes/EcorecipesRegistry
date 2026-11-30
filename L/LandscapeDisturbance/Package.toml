@@ -1,0 +1,3 @@
+name = "LandscapeDisturbance"
+repo = "https://github.com/ecorecipes/LandscapeDisturbance.jl.git"
+uuid = "9e2aaea9-95f9-4919-93a0-7cc1094aa84e"
