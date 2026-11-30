@@ -33,6 +33,7 @@ function collect_packages(workspace::String)
         dir = joinpath(workspace, entry)
         isdir(dir) || continue
         entry == REGISTRY_NAME && continue
+        entry in ("AlgebraicGames.jl", "AcceleratedAdaptation.jl") && continue
         proj_path = joinpath(dir, "Project.toml")
         isfile(proj_path) || continue
         proj = TOML.parsefile(proj_path)

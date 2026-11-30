@@ -211,6 +211,10 @@ path = "B/BayesianAdditiveRegressionTrees"
 name = "ResilienceCore"
 path = "R/ResilienceCore"
 
+[packages.e7b4c9a2-3d18-4f56-9a0b-5c2d8e4f1a3c]
+name = "CategoricalEcology"
+path = "C/CategoricalEcology"
+
 [packages.ecc83ff5-b643-490c-9834-2f677e513bf1]
 name = "AshDieback"
 path = "A/AshDieback"
