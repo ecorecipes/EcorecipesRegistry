@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.2.0"]
 CSV = ["0.10", "1"]
 DataFrames = "1.8.3 - 1"
 LinearAlgebra = "1"

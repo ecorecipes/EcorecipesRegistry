@@ -59,6 +59,10 @@ path = "S/StructuredPopulationCore"
 name = "CommunityMatrices"
 path = "C/CommunityMatrices"
 
+[packages.37ddcec5-091c-4025-a592-8dd403452901]
+name = "BiodiversityMetrics"
+path = "B/BiodiversityMetrics"
+
 [packages.44fa53de-a3b8-4fb2-957a-7c8ba15902ba]
 name = "IndividualBasedPopulationDynamics"
 path = "I/IndividualBasedPopulationDynamics"
@@ -143,6 +147,10 @@ path = "V/VitalRateModels"
 name = "QTLSim"
 path = "Q/QTLSim"
 
+[packages.b760f845-b426-4ab4-8e34-5d4dbe26d3f7]
+name = "LandscapeConnectivity"
+path = "L/LandscapeConnectivity"
+
 [packages.b9c7fdfb-c0ad-439e-95de-82bcdae34bd2]
 name = "CategoricalDecisionAnalysis"
 path = "C/CategoricalDecisionAnalysis"
@@ -166,6 +174,10 @@ path = "M/MatrixCommunityModels"
 [packages.cd3dbe2d-275d-4a8e-841a-d44f7f7abf07]
 name = "InfluenceDiagrams"
 path = "I/InfluenceDiagrams"
+
+[packages.d278681e-2e2d-44bd-80fa-2308886f1bfc]
+name = "EcosystemEnergetics"
+path = "E/EcosystemEnergetics"
 
 [packages.e29c7508-f4c5-4b16-af77-a4fecfb7735a]
 name = "BayesianAdditiveRegressionTrees"

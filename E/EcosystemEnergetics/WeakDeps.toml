@@ -1,0 +1,5 @@
+["0.1.0"]
+AdaptiveManagement = "c304ce9d-983b-4867-9f5f-514f7a675d01"
+DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
+ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
