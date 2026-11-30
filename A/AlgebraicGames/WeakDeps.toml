@@ -1,0 +1,11 @@
+["0.3.0"]
+CategoricalDecisionAnalysis = "b9c7fdfb-c0ad-439e-95de-82bcdae34bd2"
+CategoricalEcology = "e7b4c9a2-3d18-4f56-9a0b-5c2d8e4f1a3c"
+CategoricalInfluenceDiagrams = "50ddae4b-1815-42e3-91f0-2e911b0f75ff"
+EcologicalMonitoring = "1696a08e-021a-45e1-98bc-6d19b02d7a40"
+Enzyme = "7da242da-08ed-463a-9acd-ee780be4f1d9"
+Lux = "b2108857-7c20-44ae-9111-449ecde12c47"
+Optimisers = "3bd65402-5787-11e9-1adc-39752487f4e2"
+ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"
+SocioEcologicalGames = "660d4498-f694-4572-b4d4-333b8d275940"
+WildlifeEpidemiology = "ad171b5c-788d-4677-95a8-45fce9b447bb"

@@ -1,0 +1,11 @@
+["0.3.0"]
+CategoricalDecisionAnalysis = "0.1"
+CategoricalEcology = "0.1"
+CategoricalInfluenceDiagrams = "0.1"
+EcologicalMonitoring = "0.1"
+Enzyme = "0.13"
+Lux = "1"
+Optimisers = "0.4"
+ResilienceCore = "0.1"
+SocioEcologicalGames = "0.1"
+WildlifeEpidemiology = "0.1"

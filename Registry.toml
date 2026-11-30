@@ -123,6 +123,10 @@ path = "C/CategoricalBayesianNetworks"
 name = "MarkovCategories"
 path = "M/MarkovCategories"
 
+[packages.8d164a3d-0d5d-46e5-bc2d-75a7d5404b19]
+name = "AlgebraicGames"
+path = "A/AlgebraicGames"
+
 [packages.8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104]
 name = "EcologicalInterfaces"
 path = "E/EcologicalInterfaces"
