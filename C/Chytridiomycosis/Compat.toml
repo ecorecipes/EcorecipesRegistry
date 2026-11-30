@@ -2,7 +2,7 @@
 CommonSolve = "0.2.14 - 0.2"
 Dates = "1.11.0 - 1"
 Distributions = "0.25"
-DynamicalResilience = "0.3"
+DynamicalResilience = "0.3 - 0.4"
 LinearAlgebra = "1.12.0 - 1"
 LogDensityProblems = "2.2.1 - 2"
 OrdinaryDiffEqTsit5 = "2.1.5 - 2"
