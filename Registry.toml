@@ -23,6 +23,14 @@ path = "C/CategoricalPopulationDynamics"
 name = "PartiallySpecifiedModels"
 path = "P/PartiallySpecifiedModels"
 
+[packages.1675c7a8-665c-4165-9964-cabbf8f6a906]
+name = "ConservationPlanning"
+path = "C/ConservationPlanning"
+
+[packages.1696a08e-021a-45e1-98bc-6d19b02d7a40]
+name = "EcologicalMonitoring"
+path = "E/EcologicalMonitoring"
+
 [packages.195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5]
 name = "BayesianNetworkInference"
 path = "B/BayesianNetworkInference"
@@ -123,6 +131,10 @@ path = "C/CausalLoopDiagrams"
 name = "CellularAutomataCore"
 path = "C/CellularAutomataCore"
 
+[packages.a69108ca-53ef-4d25-a6a1-2a08c7343dec]
+name = "EcologicalDistributionModels"
+path = "E/EcologicalDistributionModels"
+
 [packages.a7c3e1d4-8f2b-4e9a-b6d5-3c1f8a9e7b2d]
 name = "VitalRateModels"
 path = "V/VitalRateModels"
@@ -134,6 +146,10 @@ path = "Q/QTLSim"
 [packages.b9c7fdfb-c0ad-439e-95de-82bcdae34bd2]
 name = "CategoricalDecisionAnalysis"
 path = "C/CategoricalDecisionAnalysis"
+
+[packages.c304ce9d-983b-4867-9f5f-514f7a675d01]
+name = "AdaptiveManagement"
+path = "A/AdaptiveManagement"
 
 [packages.c6b9e98e-d978-423e-90bc-2541a79df2a3]
 name = "EcologicalBayesianNetworks"

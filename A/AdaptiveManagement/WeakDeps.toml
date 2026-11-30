@@ -1,0 +1,7 @@
+["0.1.0"]
+DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
+FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
+POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
+ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"

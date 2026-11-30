@@ -1,0 +1,4 @@
+["0.1.0"]
+DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
+FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"
