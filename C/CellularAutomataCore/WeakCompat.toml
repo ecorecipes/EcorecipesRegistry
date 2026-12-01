@@ -1,6 +1,7 @@
 ["0.1.0"]
 Agents = "7"
 Ark = "0.5"
+DecisionAnalysis = "0.1"
 FFTW = "1"
 KernelAbstractions = "0.9"
 Random = "1"

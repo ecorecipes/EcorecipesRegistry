@@ -91,6 +91,10 @@ path = "M/MatrixProjectionModels"
 name = "DynamicalResilience"
 path = "D/DynamicalResilience"
 
+[packages.54e5b04e-ea0c-4758-b12b-d63d1d50296d]
+name = "BipartiteEcologicalNetworks"
+path = "B/BipartiteEcologicalNetworks"
+
 [packages.590d4596-919e-4d5f-b4a5-097a6400eab8]
 name = "BayesianNetworkFormats"
 path = "B/BayesianNetworkFormats"
@@ -98,6 +102,10 @@ path = "B/BayesianNetworkFormats"
 [packages.5a68bfab-dffa-4d3c-8723-3d784ca1a3c3]
 name = "ContinuousStatePopulationDynamics"
 path = "C/ContinuousStatePopulationDynamics"
+
+[packages.616d27c2-caff-4427-9f4e-7ea32cc0929b]
+name = "EffectivePopulationSize"
+path = "E/EffectivePopulationSize"
 
 [packages.622e49ff-531b-4915-9a6c-e6359157e6de]
 name = "CategoricalCellularAutomata"

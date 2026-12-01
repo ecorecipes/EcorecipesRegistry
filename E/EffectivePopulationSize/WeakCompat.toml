@@ -1,0 +1,7 @@
+["0.1.0"]
+DecisionAnalysis = "0.1"
+EcologicalMonitoring = "0.1"
+IntegralProjectionModels = "0.2"
+MatrixProjectionModels = "0.2"
+PopulationViability = "0.1"
+ResilienceCore = "0.1"

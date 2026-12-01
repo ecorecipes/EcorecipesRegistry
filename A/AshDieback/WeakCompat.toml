@@ -1,3 +1,4 @@
 ["0.1.0"]
+DecisionAnalysis = "0.1"
 MCMCChains = "7.8.0 - 7"
 Turing = "0.49"

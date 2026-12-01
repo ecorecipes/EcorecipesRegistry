@@ -1,4 +1,5 @@
 ["0.1.4"]
+EcologicalInterfaces = "0.1"
 LinearAlgebra = "1"
 Random = "1"
 Statistics = "1"

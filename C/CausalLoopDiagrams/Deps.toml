@@ -1,7 +1,9 @@
 ["0.1.0"]
 ACSets = "227ef7b5-1206-438b-ac65-934d6da304b8"
 BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
+EcologicalInterfaces = "8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104"
 FiniteKernels = "2ee73795-50db-4096-9573-22982ed4949b"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 OrderedCollections = "bac558e1-5e72-5ebc-8fee-abe8a469f55d"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"

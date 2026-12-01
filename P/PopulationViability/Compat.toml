@@ -1,6 +1,6 @@
 ["0.1.0"]
 Distributions = "0.25"
-EcologicalInterfaces = "0.1"
+EcologicalInterfaces = "0.1.1 - 0.1"
 LinearAlgebra = "1"
 Logging = "1"
 Optim = "1 - 2"

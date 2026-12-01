@@ -2,3 +2,4 @@
 Catalyst = "17"
 CausalLoopDiagrams = "0.1"
 CommunityMatrices = "0.1 - 0.2"
+DecisionAnalysis = "0.1"
