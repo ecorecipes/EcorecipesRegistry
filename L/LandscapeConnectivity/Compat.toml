@@ -1,5 +1,5 @@
-["0.1.0"]
-EcologicalInterfaces = "0.1"
+["0.1.1"]
+EcologicalInterfaces = "0.1.2 - 0.1"
 ForwardDiff = "1"
 Graphs = "1"
 LinearAlgebra = "1"

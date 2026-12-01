@@ -1,7 +1,7 @@
-["0.4.0"]
+["0.4.1"]
 CommonSolve = "0.2"
 DynamicalResilience = "0.3 - 0.4"
-EcologicalInterfaces = "0.1"
+EcologicalInterfaces = "0.1.2 - 0.1"
 LinearAlgebra = "1"
 Random = "1"
 ResilienceCore = "0.1"

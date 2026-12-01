@@ -1,4 +1,4 @@
-["0.4.0"]
+["0.4.1"]
 DelayDiffEq = "bcd4f6db-9728-5f36-b5f7-82caef46ccdb"
 JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
 OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
