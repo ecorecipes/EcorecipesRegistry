@@ -191,6 +191,10 @@ path = "C/CategoricalDecisionAnalysis"
 name = "AdaptiveManagement"
 path = "A/AdaptiveManagement"
 
+[packages.c37dfd7a-a6da-4943-915d-b88b3aeaedd1]
+name = "EcologicalCaseStudies"
+path = "E/EcologicalCaseStudies"
+
 [packages.c6b9e98e-d978-423e-90bc-2541a79df2a3]
 name = "EcologicalBayesianNetworks"
 path = "E/EcologicalBayesianNetworks"
