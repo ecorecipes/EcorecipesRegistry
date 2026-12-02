@@ -65,9 +65,48 @@ function encode_compat_value(vs::AbstractString)
     return length(ranges) == 1 ? ranges[1] : ranges
 end
 
+function check_json_compat(pkgs)
+    offenders = String[]
+    checked = 0
+    for p in pkgs
+        candidates = Tuple{String,AbstractDict}[
+            ("$(p.repo_dir)/Project.toml", p.compat),
+        ]
+        val_proj_path = joinpath(p.dir, "validation", "Project.toml")
+        if isfile(val_proj_path)
+            val_proj = TOML.parsefile(val_proj_path)
+            push!(candidates, ("$(p.repo_dir)/validation/Project.toml", get(val_proj, "compat", Dict{String,Any}())))
+        end
+        for (label, compat) in candidates
+            haskey(compat, "JSON") || continue
+            checked += 1
+            raw_val = compat["JSON"]
+            raw = raw_val isa AbstractVector ? join(string.(raw_val), ", ") : String(raw_val)
+            ok = false
+            try
+                spec = Pkg.Versions.semver_spec(raw)
+                ok = (v"0.21.4" ∈ spec) && (v"1.0.0" ∈ spec)
+            catch
+                ok = false
+            end
+            if !ok
+                push!(offenders, "  - $(label): JSON = $(repr(raw)) (must support both JSON 0.21 and JSON 1.x, e.g. \"0.21, 1\")")
+            end
+        end
+    end
+    if !isempty(offenders)
+        error(
+            "JSON compat lint failed (every package declaring JSON compat must support both JSON 0.21 for Catlab/Compose co-resolution and JSON 1.x):\n" *
+            join(offenders, "\n")
+        )
+    end
+    return checked
+end
+
 function sync!()
     pkgs = collect_packages(WORKSPACE_DIR)
     isempty(pkgs) && error("No Julia packages found in $WORKSPACE_DIR")
+    json_checked = check_json_compat(pkgs)
 
     reg_packages = Dict{String,Any}()
     for p in pkgs
@@ -156,6 +195,7 @@ function sync!()
         info = Pkg.Registry.registry_info(inst, pkg_entry)
         @assert !isempty(info.version_info) "Empty version_info for $(pkg_entry.name)"
     end
+    println("JSON compat lint passed ($(json_checked) Project.toml files with JSON compat verified for 0.21 and 1.x).")
     println("Synced and validated $(REGISTRY_NAME): $(length(pkgs)) packages indexed cleanly.")
 end
 

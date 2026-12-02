@@ -1,3 +1,4 @@
-["0.1.0"]
+["0.1.1"]
+BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
 Catlab = "134e5e36-593f-5add-ad60-77f754baafbe"
 DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"

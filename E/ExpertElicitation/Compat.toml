@@ -1,6 +1,7 @@
-["0.1.1"]
+["0.1.2"]
 Distributions = "0.25"
 EcologicalInterfaces = "0.1"
+JSON = ["0.21", "1"]
 LinearAlgebra = "1"
 Logging = "1"
 Optim = "1 - 2"

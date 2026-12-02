@@ -1,6 +1,4 @@
-["0.1.0"]
-ACSets = "0.2.29 - 0.2"
-BayesianNetworks = "0.1"
+["0.1.1"]
 EcologicalInterfaces = "0.1"
 FiniteKernels = "0.1"
 LinearAlgebra = "1"
