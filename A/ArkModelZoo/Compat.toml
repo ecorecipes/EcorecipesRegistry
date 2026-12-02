@@ -1,6 +1,8 @@
 ["0.2.0"]
 Ark = "0.4"
 DynamicalResilience = "0.3 - 0.4"
+Random = "1"
 ResilienceCore = "0.1"
 SciMLBase = "3.58.0 - 3"
+Statistics = "1"
 julia = "1.13.0 - 1"

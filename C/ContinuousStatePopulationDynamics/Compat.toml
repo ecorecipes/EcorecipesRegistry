@@ -1,5 +1,7 @@
 ["0.2.0"]
 CommonSolve = "0.2"
+LinearAlgebra = "1"
+Random = "1"
 ResilienceCore = "0.1"
 SciMLBase = "3.58.0 - 3"
 StructuredPopulationCore = "0.1.3 - 0.1"
