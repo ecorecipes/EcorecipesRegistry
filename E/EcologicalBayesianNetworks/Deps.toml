@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 BayesianNetworkFormats = "590d4596-919e-4d5f-b4a5-097a6400eab8"
 BayesianNetworkInference = "195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5"
 BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"

@@ -1,4 +1,4 @@
-["0.1.7"]
+["0.1.8"]
 Catlab = "0.17"
 LinearAlgebra = "1"
 Random = "1.11.0 - 1"

@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 AbstractMCMC = "80f14c24-f653-4e6a-9b94-39d6b0f70001"
 CommonSolve = "38540f10-b2f7-11e9-35d8-d573e4eb0ff2"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"

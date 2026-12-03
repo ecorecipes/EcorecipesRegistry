@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 Catlab = "0.17"
 CellularAutomataCore = "0.1"
 julia = "1.13.0 - 1"

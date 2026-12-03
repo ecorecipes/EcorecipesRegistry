@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 AbstractMCMC = "5.17.0 - 5"
 CommonSolve = "0.2.14 - 0.2"
 Distributions = "0.25.133 - 0.25"

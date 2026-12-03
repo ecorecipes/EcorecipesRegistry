@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 BayesianNetworkFormats = "0.1"
 BayesianNetworkInference = "0.1"
 BayesianNetworks = "0.1"

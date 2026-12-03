@@ -1,4 +1,4 @@
-["0.2.0"]
+["0.2.1"]
 CategoricalPopulationDynamics = "0.1"
 DecisionAnalysis = "0.1.1 - 0.1"
 FiniteKernels = "0.1"

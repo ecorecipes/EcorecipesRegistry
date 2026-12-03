@@ -1,4 +1,4 @@
-["0.1.7"]
+["0.1.8"]
 ContinuousStatePopulationDynamics = "0.1 - 0.2"
 FiniteStatePopulationDynamics = "0.1 - 0.2"
 IndividualBasedPopulationDynamics = "0.1 - 0.2"

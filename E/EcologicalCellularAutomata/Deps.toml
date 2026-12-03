@@ -1,4 +1,4 @@
-["0.1.0"]
+["0.1.1"]
 CellularAutomataCore = "a487d8a1-ae30-4227-807a-1df2ba951c8b"
 EcologicalInterfaces = "8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104"
 FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
