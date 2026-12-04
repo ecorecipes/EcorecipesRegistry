@@ -1,4 +1,4 @@
-["0.1.4"]
+["0.1.5"]
 BayesianAdditiveRegressionTrees = "e29c7508-f4c5-4b16-af77-a4fecfb7735a"
 BayesianNetworkInference = "195c3fd5-7fa7-45ed-aaa0-a92a9a2fe9e5"
 BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"

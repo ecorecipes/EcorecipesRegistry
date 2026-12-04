@@ -1,4 +1,4 @@
-["0.1.6"]
+["0.2.0"]
 AdaptiveManagement = "c304ce9d-983b-4867-9f5f-514f7a675d01"
 BayesianNetworkLearning = "c6f86d51-2ece-4d71-8f22-93eafaa418c3"
 BiodiversityMetrics = "37ddcec5-091c-4025-a592-8dd403452901"
@@ -21,6 +21,7 @@ LandscapeConnectivity = "b760f845-b426-4ab4-8e34-5d4dbe26d3f7"
 LandscapeDisturbance = "9e2aaea9-95f9-4919-93a0-7cc1094aa84e"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 MatrixProjectionModels = "521f12cc-5854-454d-93a2-8be28ae7cee2"
+ModelProvenance = "652e14c7-b9be-435a-ab9a-9dbf84f10d7a"
 PopulationViability = "44bf1db3-0ef7-4c2c-b702-c00d6b5bca85"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"

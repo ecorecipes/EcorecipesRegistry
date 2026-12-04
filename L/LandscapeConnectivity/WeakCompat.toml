@@ -1,5 +1,6 @@
-["0.1.1"]
+["0.1.2"]
 ConservationPlanning = "0.1"
 DecisionAnalysis = "0.1"
 EcologicalDistributionModels = "0.1"
+Rasters = "0.15"
 ResilienceCore = "0.1"

@@ -1,5 +1,6 @@
-["0.1.1"]
+["0.1.2"]
 ConservationPlanning = "1675c7a8-665c-4165-9964-cabbf8f6a906"
 DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
 EcologicalDistributionModels = "a69108ca-53ef-4d25-a6a1-2a08c7343dec"
+Rasters = "a3a2b9e3-a471-40c9-b274-f788e487c689"
 ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"

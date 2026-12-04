@@ -1,4 +1,4 @@
-["0.1.4"]
+["0.1.5"]
 EcologicalInterfaces = "0.1"
 JuMP = "1.32.0 - 1"
 LinearAlgebra = "1"
