@@ -1,11 +1,7 @@
-["0.2.0"]
+["0.3.0"]
 Aeolis = "275b8ea7-c103-4ed2-bde0-0231911d138f"
 AshDieback = "ecc83ff5-b643-490c-9834-2f677e513bf1"
-AssistedAdaptationDesign = "ffe90467-5e17-4cad-bab1-5162ace95cf8"
 CategoricalEcology = "e7b4c9a2-3d18-4f56-9a0b-5c2d8e4f1a3c"
 Chytridiomycosis = "225de920-55da-40a7-8ddb-3f32ee84be8d"
-EcologicalCausalInference = "898c9469-430a-4092-92f5-57bd1636a498"
-EcologicalMetaAnalysis = "ba6de361-9197-4f23-aa1a-80f150024ada"
-EcologicalSensitivity = "5a4f976e-9ebf-4a54-8d06-59426111ea26"
 PowderyMildew = "9cc6b1a6-1e1e-46d8-b981-dc63df3b4b29"
 QTLSim = "b3d9c2a1-4e6f-4b28-9f7a-1c2d3e4f5a6b"

@@ -1,11 +1,7 @@
-["0.2.0"]
+["0.3.0"]
 Aeolis = "0.1"
 AshDieback = "0.1"
-AssistedAdaptationDesign = "0.1"
 CategoricalEcology = "0.1"
 Chytridiomycosis = "0.2"
-EcologicalCausalInference = "0.1"
-EcologicalMetaAnalysis = "0.1"
-EcologicalSensitivity = "0.1"
 PowderyMildew = "0.1"
 QTLSim = "0.1"
