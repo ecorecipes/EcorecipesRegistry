@@ -1,4 +1,5 @@
-["0.1.0"]
+["0.1.1"]
 DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
 EcologicalDistributionModels = "a69108ca-53ef-4d25-a6a1-2a08c7343dec"
+ModelProvenance = "652e14c7-b9be-435a-ab9a-9dbf84f10d7a"
 ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"

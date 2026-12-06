@@ -1,4 +1,5 @@
-["0.1.0"]
-DecisionAnalysis = "0.1"
+["0.1.1"]
+DecisionAnalysis = "0.1.6 - 0.1"
 EcologicalDistributionModels = "0.1"
+ModelProvenance = "0.1.1 - 0.1"
 ResilienceCore = "0.1"
