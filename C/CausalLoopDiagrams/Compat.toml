@@ -1,4 +1,4 @@
-["0.1.2"]
+["0.1.3"]
 EcologicalInterfaces = "0.1"
 FiniteKernels = "0.1"
 LinearAlgebra = "1"

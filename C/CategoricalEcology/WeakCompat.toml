@@ -1,4 +1,4 @@
-["0.1.4"]
+["0.1.5"]
 AdaptiveManagement = "0.1"
 AssistedAdaptationDesign = "0.1"
 BayesianNetworkLearning = "0.1"
@@ -16,6 +16,7 @@ EffectivePopulationSize = "0.1"
 ExpertElicitation = "0.1"
 LandscapeConnectivity = "0.1"
 LandscapeDisturbance = "0.1"
+LogicalEcologicalNetworks = "0.1"
 ModelProvenance = "0.1"
 PopulationViability = "0.1"
 SocioEcologicalGames = "0.1"

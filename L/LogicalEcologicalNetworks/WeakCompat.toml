@@ -1,0 +1,8 @@
+["0.1.0"]
+CausalLoopDiagrams = "0.1.3 - 0.1"
+DecisionAnalysis = "0.1"
+DynamicalResilience = "0.4"
+EcologicalSensitivity = "0.1"
+ExpertElicitation = "0.1"
+ModelProvenance = "0.1"
+ResilienceCore = "0.1"

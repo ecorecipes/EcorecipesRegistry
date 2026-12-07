@@ -1,0 +1,8 @@
+["0.1.0"]
+CausalLoopDiagrams = "a1d5c0e2-9b47-4e3a-8f61-3c2d6b8e7f10"
+DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
+DynamicalResilience = "54629d0c-0bd5-4489-a333-4d325b057304"
+EcologicalSensitivity = "5a4f976e-9ebf-4a54-8d06-59426111ea26"
+ExpertElicitation = "9c78b49a-bc65-4265-a875-57edaa317240"
+ModelProvenance = "652e14c7-b9be-435a-ab9a-9dbf84f10d7a"
+ResilienceCore = "e31f93f6-99b1-4a70-b0c5-c402beffe4e1"

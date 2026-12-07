@@ -79,6 +79,10 @@ path = "N/NetLogo"
 name = "BayesianNetworks"
 path = "B/BayesianNetworks"
 
+[packages.4fa106bc-3dee-4a68-93ec-ef5d7faa808b]
+name = "LogicalEcologicalNetworks"
+path = "L/LogicalEcologicalNetworks"
+
 [packages.50ddae4b-1815-42e3-91f0-2e911b0f75ff]
 name = "CategoricalInfluenceDiagrams"
 path = "C/CategoricalInfluenceDiagrams"
