@@ -1,0 +1,5 @@
+["0.1.0"]
+BayesianNetworks = "0.1"
+CausalLoopDiagrams = "0.1.3 - 0.1"
+DecisionAnalysis = "0.1"
+LogicalEcologicalNetworks = "0.1"

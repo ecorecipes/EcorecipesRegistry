@@ -1,4 +1,4 @@
-["0.1.5"]
+["0.1.6"]
 AdaptiveManagement = "c304ce9d-983b-4867-9f5f-514f7a675d01"
 AssistedAdaptationDesign = "ffe90467-5e17-4cad-bab1-5162ace95cf8"
 BayesianNetworkLearning = "c6f86d51-2ece-4d71-8f22-93eafaa418c3"
@@ -8,6 +8,7 @@ CategoricalDecisionAnalysis = "b9c7fdfb-c0ad-439e-95de-82bcdae34bd2"
 ConservationPlanning = "1675c7a8-665c-4165-9964-cabbf8f6a906"
 EcologicalCausalInference = "898c9469-430a-4092-92f5-57bd1636a498"
 EcologicalDistributionModels = "a69108ca-53ef-4d25-a6a1-2a08c7343dec"
+EcologicalKnowledgeGraphs = "35b5beb2-7309-4924-8a38-ba25f0a14f42"
 EcologicalMetaAnalysis = "ba6de361-9197-4f23-aa1a-80f150024ada"
 EcologicalMonitoring = "1696a08e-021a-45e1-98bc-6d19b02d7a40"
 EcologicalSensitivity = "5a4f976e-9ebf-4a54-8d06-59426111ea26"

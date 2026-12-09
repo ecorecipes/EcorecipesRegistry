@@ -1,0 +1,5 @@
+["0.1.0"]
+BayesianNetworks = "47d2e50c-3d9a-425e-96fd-023c794d3c65"
+CausalLoopDiagrams = "a1d5c0e2-9b47-4e3a-8f61-3c2d6b8e7f10"
+DecisionAnalysis = "6a9d793e-d09c-4461-8cb4-55c12d181024"
+LogicalEcologicalNetworks = "4fa106bc-3dee-4a68-93ec-ef5d7faa808b"

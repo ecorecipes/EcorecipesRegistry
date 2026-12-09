@@ -59,9 +59,17 @@ path = "S/StructuredPopulationCore"
 name = "CommunityMatrices"
 path = "C/CommunityMatrices"
 
+[packages.35b5beb2-7309-4924-8a38-ba25f0a14f42]
+name = "EcologicalKnowledgeGraphs"
+path = "E/EcologicalKnowledgeGraphs"
+
 [packages.37ddcec5-091c-4025-a592-8dd403452901]
 name = "BiodiversityMetrics"
 path = "B/BiodiversityMetrics"
+
+[packages.38468f94-5034-4fbf-8ec1-930d18f18a73]
+name = "Datalog"
+path = "D/Datalog"
 
 [packages.44bf1db3-0ef7-4c2c-b702-c00d6b5bca85]
 name = "PopulationViability"
@@ -110,6 +118,10 @@ path = "E/EcologicalSensitivity"
 [packages.5a68bfab-dffa-4d3c-8723-3d784ca1a3c3]
 name = "ContinuousStatePopulationDynamics"
 path = "C/ContinuousStatePopulationDynamics"
+
+[packages.5fac91e5-9778-45ea-b573-a44dd5dbdb09]
+name = "ProbLog"
+path = "P/ProbLog"
 
 [packages.616d27c2-caff-4427-9f4e-7ea32cc0929b]
 name = "EffectivePopulationSize"
