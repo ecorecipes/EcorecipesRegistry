@@ -1,0 +1,7 @@
+["0.2.0"]
+CategoricalArrays = "324d7699-5711-5eae-9e2f-1d82baa6b597"
+INLACompatGPL = "975ef66f-575c-4a15-9f75-b4dedba243b7"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Proj = "c94c279d-25a6-4763-9509-64d165bea63e"
+Rasters = "a3a2b9e3-a471-40c9-b274-f788e487c689"
+RecipesBase = "3cdcf5f2-1ef4-517c-9805-6587b60abb01"

@@ -1,0 +1,5 @@
+["0.1.0"]
+GSL_jll = "1b77fbbe-d8ee-58f0-85f9-836ddc23a7a4"
+INLACompatGPL_jll = "dacdcc64-5fb9-5890-bdff-23c6c1767f50"
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+Rmath_jll = "f50d1b31-88e8-58de-be2c-1cc44531875f"

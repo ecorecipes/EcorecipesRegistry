@@ -151,6 +151,10 @@ path = "D/DominguezGarcia2019"
 name = "CategoricalBayesianNetworks"
 path = "C/CategoricalBayesianNetworks"
 
+[packages.85fe83b3-6bc7-4461-b4cd-47c95b0b0695]
+name = "IntegratedNestedLaplaceApproximation"
+path = "I/IntegratedNestedLaplaceApproximation"
+
 [packages.89535b7d-47b5-4a7c-ab85-485cba9d75b9]
 name = "MarkovCategories"
 path = "M/MarkovCategories"
@@ -166,6 +170,10 @@ path = "A/AlgebraicGames"
 [packages.8e6d5b20-9a4f-4c72-b61e-3f2d7c8a9104]
 name = "EcologicalInterfaces"
 path = "E/EcologicalInterfaces"
+
+[packages.975ef66f-575c-4a15-9f75-b4dedba243b7]
+name = "INLACompatGPL"
+path = "I/INLACompatGPL"
 
 [packages.9c78b49a-bc65-4265-a875-57edaa317240]
 name = "ExpertElicitation"
@@ -250,6 +258,10 @@ path = "I/InfluenceDiagrams"
 [packages.d278681e-2e2d-44bd-80fa-2308886f1bfc]
 name = "EcosystemEnergetics"
 path = "E/EcosystemEnergetics"
+
+[packages.dacdcc64-5fb9-5890-bdff-23c6c1767f50]
+name = "INLACompatGPL_jll"
+path = "I/INLACompatGPL_jll"
 
 [packages.e29c7508-f4c5-4b16-af77-a4fecfb7735a]
 name = "BayesianAdditiveRegressionTrees"
