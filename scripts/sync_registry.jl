@@ -1,17 +1,38 @@
 #!/usr/bin/env julia
 # Populate or refresh EcorecipesRegistry from sibling package Project.toml files.
+# Preserves previously registered versions in Versions.toml / Deps.toml / Compat.toml
+# and preserves existing Registry.toml entries unless --prune is passed.
+#
 # Usage:
-#   julia +1.13 EcorecipesRegistry/scripts/sync_registry.jl [workspace_dir]
+#   julia +1.13 EcorecipesRegistry/scripts/sync_registry.jl [workspace_dir] [--only=RepoA.jl,RepoB.jl] [--prune]
 
 using TOML
 using Pkg
 using SHA
 
 const REGISTRY_DIR = normpath(joinpath(@__DIR__, ".."))
-const WORKSPACE_DIR = length(ARGS) >= 1 ? abspath(ARGS[1]) : normpath(joinpath(REGISTRY_DIR, ".."))
 const REGISTRY_UUID = "7c4a91d2-5b8e-4e13-9f21-8a3c6d4e5019"
 const REGISTRY_NAME = "EcorecipesRegistry"
 const REGISTRY_REPO = "https://github.com/ecorecipes/EcorecipesRegistry.git"
+
+function parse_cli_args(args)
+    workspace = normpath(joinpath(REGISTRY_DIR, ".."))
+    only_repos = nothing
+    prune = false
+    for a in args
+        if startswith(a, "--only=")
+            names = filter(!isempty, strip.(split(a[8:end], ",")))
+            only_repos = Set(String.(names))
+        elseif a == "--prune"
+            prune = true
+        elseif !startswith(a, "-")
+            workspace = abspath(a)
+        else
+            error("Unknown option: $a")
+        end
+    end
+    return (; workspace, only_repos, prune)
+end
 
 function tree_sha_for_repo(repo_dir::String)
     # Prefer git HEAD tree hash when available and clean/committed; fallback to Pkg.GitTools.tree_hash
@@ -27,9 +48,10 @@ function tree_sha_for_repo(repo_dir::String)
     return bytes2hex(Pkg.GitTools.tree_hash(repo_dir))
 end
 
-function collect_packages(workspace::String)
+function collect_packages(workspace::String, only_repos::Union{Nothing,Set{String}})
     pkgs = NamedTuple[]
     for entry in sort(readdir(workspace))
+        only_repos !== nothing && !(entry in only_repos) && continue
         dir = joinpath(workspace, entry)
         isdir(dir) || continue
         entry == REGISTRY_NAME && continue
@@ -52,6 +74,10 @@ function collect_packages(workspace::String)
     return pkgs
 end
 
+function read_toml_or_empty(path::String)
+    return isfile(path) ? TOML.parsefile(path) : Dict{String,Any}()
+end
+
 function write_toml_sorted(path::String, d::AbstractDict)
     mkpath(dirname(path))
     open(path, "w") do io
@@ -63,6 +89,16 @@ function encode_compat_value(vs::AbstractString)
     spec = Pkg.Versions.semver_spec(String(vs))
     ranges = [string(r) for r in spec.ranges]
     return length(ranges) == 1 ? ranges[1] : ranges
+end
+
+function registry_version_string(raw::AbstractString)
+    vn = VersionNumber(raw)
+    base = "$(vn.major).$(vn.minor).$(vn.patch)"
+    if isempty(vn.build)
+        return base
+    else
+        return base * "+" * join(vn.build, ".")
+    end
 end
 
 function check_json_compat(pkgs)
@@ -103,12 +139,18 @@ function check_json_compat(pkgs)
     return checked
 end
 
-function sync!()
-    pkgs = collect_packages(WORKSPACE_DIR)
-    isempty(pkgs) && error("No Julia packages found in $WORKSPACE_DIR")
+function sync!(; workspace::String, only_repos::Union{Nothing,Set{String}}, prune::Bool)
+    pkgs = collect_packages(workspace, only_repos)
+    isempty(pkgs) && error("No Julia packages found in $workspace")
     json_checked = check_json_compat(pkgs)
 
-    reg_packages = Dict{String,Any}()
+    reg_path = joinpath(REGISTRY_DIR, "Registry.toml")
+    reg_packages = if !prune && isfile(reg_path)
+        copy(get(TOML.parsefile(reg_path), "packages", Dict{String,Any}()))
+    else
+        Dict{String,Any}()
+    end
+
     for p in pkgs
         letter = uppercase(string(first(p.name)))
         rel_path = joinpath(letter, p.name)
@@ -125,36 +167,43 @@ function sync!()
         )
         write_toml_sorted(joinpath(pkg_dir, "Package.toml"), pkg_toml)
 
-        # Versions.toml (registered version string; pre-release -DEV stripped to major.minor.patch for valid registry release entry)
-        vn = VersionNumber(p.version)
-        reg_ver = isempty(vn.prerelease) ? p.version : "$(vn.major).$(vn.minor).$(vn.patch)"
+        # Versions.toml — merge into existing versions so prior releases remain resolvable
+        reg_ver = registry_version_string(p.version)
         tsha = tree_sha_for_repo(p.dir)
-        versions_toml = Dict(reg_ver => Dict("git-tree-sha1" => tsha))
-        write_toml_sorted(joinpath(pkg_dir, "Versions.toml"), versions_toml)
+        versions_path = joinpath(pkg_dir, "Versions.toml")
+        versions_toml = read_toml_or_empty(versions_path)
+        versions_toml[reg_ver] = Dict("git-tree-sha1" => tsha)
+        write_toml_sorted(versions_path, versions_toml)
 
-        # Deps.toml (core deps)
-        deps_toml = Dict{String,Any}()
+        # Deps.toml (core deps) — preserve prior version blocks
+        deps_path = joinpath(pkg_dir, "Deps.toml")
+        deps_toml = read_toml_or_empty(deps_path)
         if !isempty(p.deps)
             deps_toml[reg_ver] = Dict{String,String}(string(k) => string(v) for (k, v) in p.deps)
+        else
+            delete!(deps_toml, reg_ver)
         end
         if !isempty(deps_toml)
-            write_toml_sorted(joinpath(pkg_dir, "Deps.toml"), deps_toml)
+            write_toml_sorted(deps_path, deps_toml)
         else
-            rm(joinpath(pkg_dir, "Deps.toml"); force=true)
+            rm(deps_path; force=true)
         end
 
-        # WeakDeps.toml (Julia 1.9+ registry format for package extensions)
-        weakdeps_toml = Dict{String,Any}()
+        # WeakDeps.toml (Julia 1.9+ registry format for package extensions) — preserve prior version blocks
+        weakdeps_path = joinpath(pkg_dir, "WeakDeps.toml")
+        weakdeps_toml = read_toml_or_empty(weakdeps_path)
         if !isempty(p.weakdeps)
             weakdeps_toml[reg_ver] = Dict{String,String}(string(k) => string(v) for (k, v) in p.weakdeps)
+        else
+            delete!(weakdeps_toml, reg_ver)
         end
         if !isempty(weakdeps_toml)
-            write_toml_sorted(joinpath(pkg_dir, "WeakDeps.toml"), weakdeps_toml)
+            write_toml_sorted(weakdeps_path, weakdeps_toml)
         else
-            rm(joinpath(pkg_dir, "WeakDeps.toml"); force=true)
+            rm(weakdeps_path; force=true)
         end
 
-        # Compat.toml (julia + core deps) and WeakCompat.toml (weakdeps)
+        # Compat.toml (julia + core deps) and WeakCompat.toml (weakdeps) — preserve prior version blocks
         core_compat = Dict{String,Any}()
         weak_compat = Dict{String,Any}()
         for (k, v) in p.compat
@@ -166,15 +215,31 @@ function sync!()
                 weak_compat[ks] = enc
             end
         end
+
+        compat_path = joinpath(pkg_dir, "Compat.toml")
+        compat_toml = read_toml_or_empty(compat_path)
         if !isempty(core_compat)
-            write_toml_sorted(joinpath(pkg_dir, "Compat.toml"), Dict(reg_ver => core_compat))
+            compat_toml[reg_ver] = core_compat
         else
-            rm(joinpath(pkg_dir, "Compat.toml"); force=true)
+            delete!(compat_toml, reg_ver)
         end
-        if !isempty(weak_compat)
-            write_toml_sorted(joinpath(pkg_dir, "WeakCompat.toml"), Dict(reg_ver => weak_compat))
+        if !isempty(compat_toml)
+            write_toml_sorted(compat_path, compat_toml)
         else
-            rm(joinpath(pkg_dir, "WeakCompat.toml"); force=true)
+            rm(compat_path; force=true)
+        end
+
+        weakcompat_path = joinpath(pkg_dir, "WeakCompat.toml")
+        weakcompat_toml = read_toml_or_empty(weakcompat_path)
+        if !isempty(weak_compat)
+            weakcompat_toml[reg_ver] = weak_compat
+        else
+            delete!(weakcompat_toml, reg_ver)
+        end
+        if !isempty(weakcompat_toml)
+            write_toml_sorted(weakcompat_path, weakcompat_toml)
+        else
+            rm(weakcompat_path; force=true)
         end
     end
 
@@ -185,18 +250,19 @@ function sync!()
         "description" => "Julia package registry for the github.com/ecorecipes ecological modeling, category theory, and decision analysis suite",
         "packages" => reg_packages,
     )
-    write_toml_sorted(joinpath(REGISTRY_DIR, "Registry.toml"), reg_toml)
+    write_toml_sorted(reg_path, reg_toml)
 
-    # Validate registry parses cleanly with Julia's Pkg.Registry.RegistryInstance
+    # Validate the entire registry parses cleanly with Julia's Pkg.Registry.RegistryInstance
     inst = Pkg.Registry.RegistryInstance(REGISTRY_DIR)
     @assert inst.name == REGISTRY_NAME
-    @assert length(inst.pkgs) == length(pkgs)
+    @assert length(inst.pkgs) == length(reg_packages)
     for (uuid, pkg_entry) in inst.pkgs
         info = Pkg.Registry.registry_info(inst, pkg_entry)
         @assert !isempty(info.version_info) "Empty version_info for $(pkg_entry.name)"
     end
     println("JSON compat lint passed ($(json_checked) Project.toml files with JSON compat verified for 0.21 and 1.x).")
-    println("Synced and validated $(REGISTRY_NAME): $(length(pkgs)) packages indexed cleanly.")
+    println("Synced $(length(pkgs)) package(s); validated $(REGISTRY_NAME) ($(length(inst.pkgs)) total packages indexed cleanly).")
 end
 
-sync!()
+opts = parse_cli_args(ARGS)
+sync!(; workspace = opts.workspace, only_repos = opts.only_repos, prune = opts.prune)
